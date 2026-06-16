@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YONO 555 - Premium Casino & Slots</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial Black', Gadget, sans-serif; }
+        body { background: linear-gradient(180deg, #022c22, #01130e); color: #fff; padding: 10px; display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+        .top-nav { display: flex; justify-content: space-around; background: linear-gradient(90deg, #009977, #005544); width: 100%; max-width: 450px; padding: 10px; border-radius: 25px; border: 2px solid #00ffcc; margin-bottom: 15px; box-shadow: 0 0 10px rgba(0, 255, 204, 0.4); }
+        .nav-item { font-size: 0.75rem; text-align: center; color: #fff; font-weight: bold; cursor: pointer; }
+        .brand-title { font-size: 2.8rem; color: #ffcc00; text-shadow: 0 0 15px #ff6600, 2px 2px #000; margin-bottom: 10px; letter-spacing: 1px; }
+        .jackpot-banner { background: linear-gradient(180deg, #8a0000, #400000); width: 100%; max-width: 450px; border: 3px solid #ffcc00; border-radius: 15px; padding: 15px; text-align: center; position: relative; box-shadow: 0 8px 20px rgba(0,0,0,0.6); margin-bottom: 15px; }
+        .jackpot-title { color: #ffcc00; font-size: 1.5rem; letter-spacing: 1px; text-shadow: 1px 1px #000; }
+        .jackpot-amount { font-size: 2.5rem; color: #fff; margin: 5px 0; text-shadow: 0 0 10px #ffcc00; }
+        .provable-fair { background: #ffcc00; color: #000; font-size: 0.75rem; padding: 2px 10px; border-radius: 10px; display: inline-block; font-weight: bold; }
+        .lobby-container { width: 100%; max-width: 450px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; padding-bottom: 30px; }
+        .slot-special { grid-row: span 2; background: linear-gradient(180deg, #0011ff, #000055) !important; border: 3px solid #ff0055 !important; }
+        .game-card { background: linear-gradient(180deg, #aa7700, #331100); border: 2px solid #ffcc00; border-radius: 12px; padding: 15px 10px; text-align: center; position: relative; cursor: pointer; min-height: 140px; display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: 0 5px 15px rgba(0,0,0,0.4); transition: transform 0.2s; }
+        .game-card:active { transform: scale(0.95); }
+        .hot-tag { position: absolute; top: -5px; left: -5px; background: linear-gradient(90deg, #ff0000, #ffaa00); color: #fff; font-size: 0.7rem; padding: 2px 6px; border-radius: 5px; border: 1px solid #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.5); }
+        .game-name { font-size: 1.1rem; color: #fff; text-shadow: 1px 1px 3px #000; margin-top: 5px; }
+        .game-sub { font-size: 0.8rem; color: #ffcc00; }
+        .wallet-bar { background: rgba(0, 0, 0, 0.6); width: 100%; max-width: 450px; padding: 8px 20px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="top-nav">
+        <div class="nav-item">❤️<br>Fav</div>
+        <div class="nav-item">🎰<br>Slots</div>
+        <div class="nav-item">🚀<br>Crash</div>
+        <div class="nav-item">🃏<br>Cards</div>
+        <div class="nav-item">🦈<br>Fishing</div>
+    </div>
+    <div class="brand-title">YONO 555</div>
+    <div class="wallet-bar">
+        <span>👤 User_555</span>
+        <span style="color: #ffcc00;">🪙 Balance: <span id="balance-val" style="color: #00ffcc;">1,000</span></span>
+    </div>
+    <div class="jackpot-banner">
+        <div class="jackpot-title">JACKPOT LOTTO</div>
+        <div class="jackpot-amount" id="lotto-counter">556,317</div>
+        <div class="provable-fair">100% Random & Provable Fair</div>
+    </div>
+    <div class="lobby-container">
+        <div class="game-card" style="background: linear-gradient(180deg, #006622, #002200); border-color: #00ff66;" onclick="playGame('500 Lucky Gems')">
+            <span class="hot-tag">HOT</span><div style="font-size: 2rem;">👑</div><div class="game-name" style="color: #00ff66;">500 LUCKY GEMS</div>
+        </div>
+        <div class="game-card" style="background: linear-gradient(180deg, #660066, #220022); border-color: #ff00ff;" onclick="playGame('Gems Fortune')">
+            <span class="hot-tag">HOT</span><div style="font-size: 2rem;">🔮</div><div class="game-name">GEMS FORTUNE</div>
+        </div>
+        <div class="game-card" style="background: linear-gradient(180deg, #996600, #332200);" onclick="playGame('Fortune Gems 500')">
+            <span class="hot-tag">HOT</span><div style="font-size: 2rem;">🦅</div><div class="game-name">FORTUNE GEMS<br><span class="game-sub">500</span></div>
+        </div>
+        <div class="game-card slot-special" onclick="playGame('Super 777')">
+            <span class="hot-tag" style="background: #ff0055;">SLOTS</span><div style="font-size: 2.5rem; margin-bottom: 10px;">🎰</div><div class="game-name" style="color: #ffcc00; font-size: 1.4rem;">SUPER 777</div><div class="game-sub" style="color: #fff; font-size: 0.7rem; margin-top: 10px;">TRIPLE JACKPOT</div>
+        </div>
+        <div class="game-card" style="background: linear-gradient(180deg, #992200, #440000);" onclick="playGame('Chicken Road 2')">
+            <span class="hot-tag">HOT</span><div style="font-size: 2rem;">🐔</div><div class="game-name">CHICKEN ROAD 2</div>
+        </div>
+        <div class="game-card" style="background: linear-gradient(180deg, #770000, #330000); border-color: #ff0033;" onclick="playGame('Aviator')">
+            <span class="hot-tag" style="background: #ff0033;">CRASH</span><div style="font-size: 2rem;">🚀</div><div class="game-name" style="color: #ff3355;">AVIATOR</div>
+        </div>
+        <div class="game-card" style="background: linear-gradient(180deg, #004466, #001122); border-color: #00aaff;" onclick="playGame('Power of Kraken')">
+            <span class="hot-tag">HOT</span><div style="font-size: 2rem;">🐙</div><div class="game-name">POWER OF KRAKEN</div>
+        </div>
+        <div class="game-card" style="background: linear-gradient(180deg, #5500aa, #220044);" onclick="playGame('Lucky Lotto 555')">
+            <div style="font-size: 2rem;">🎫</div><div class="game-name">LUCKY LOTTO 555</div>
+        </div>
+        <div class="game-card" style="background: linear-gradient(180deg, #555500, #222200);" onclick="playGame('Golden Dragon')">
+            <div style="font-size: 2rem;">🐉</div><div class="game-name">GOLDEN DRAGON</div>
+        </div>
+        <div class="game-card" style="background: linear-gradient(180deg, #004411, #002200);" onclick="playGame('Rummy 555 Classic')">
+            <div style="font-size: 2rem;">🃏</div><div class="game-name">RUMMY 555</div>
+        </div>
+    </div>
+    <script>
+        let currentLotto = 556317;
+        setInterval(() => { currentLotto += Math.floor(Math.random() * 15) + 2; document.getElementById('lotto-counter').innerText = currentLotto.toLocaleString('en-IN'); }, 1500);
+        let userBalance = 1000;
+        function playGame(gameName) {
+            if(userBalance < 50) { alert("Insufficient Balance!"); return; }
+            userBalance -= 50; document.getElementById('balance-val').innerText = userBalance.toLocaleString();
+            let chance = Math.random() > 0.55; 
+            if(chance) {
+                let winAmount = Math.floor(Math.random() * 120) + 60; userBalance += winAmount;
+                document.getElementById('balance-val').innerText = userBalance.toLocaleString();
+                alert(`🎰 YONO 555 - [${gameName}]\n\n🎉 Congratulations! You Won 🪙${winAmount} Chips!`);
+            } else { alert(`🎰 YONO 555 - [${gameName}]\n\nBetter luck next time! Lost 50 Chips.`); }
+        }
+    </script>
+</body>
+</html>
